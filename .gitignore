@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Jupyter-generated files
+.ipynb_checkpoints/
+
+# Local Python environments
+.venv/
+venv/
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+
+# Editor, test, and operating-system files
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+.DS_Store
+Thumbs.db
+
+# These are independent repositories; publish and link them separately.
+/numpy-100/
+/pandas-cookbook/
+
+# Dataset sources and sharing rights have not been verified yet.
+/datasets/
+
+# Empty placeholder
+/untitled.md
+/machine learning/logistiticRegression.py
